@@ -1,0 +1,81 @@
+\documentclass[12pt]{report}
+
+\usepackage[left=1cm,right=1cm,top=1.5cm,bottom=1.5cm]{geometry}
+\usepackage{graphicx}
+\usepackage{multicol}
+
+\usepackage{PLAMacros}
+
+\begin{document}
+
+\begin{titlepage}
+	\centering
+	\vspace*{1cm}
+    \[
+        \plotA{25cm}{25cm}{20}{5}{
+            \plotPV{blue,ultra thick}{0}{11}{10}
+            \plotPV{blue,very thick}{-1}{9}{9}
+            \plotPV{blue,thick}{-2}{7}{8}
+            \plotPV{blue,semi thick}{-3}{5}{7}
+            \plotPV{blue,thick}{-4}{3}{6}
+            \plotPV{blue,very thick}{-5}{1}{5}
+            \plotPV{blue,ultra thick}{0}{-11}{-10}
+            \plotPV{blue,very thick}{1}{-9}{-9}
+            \plotPV{blue,thick}{2}{-7}{-8}
+            \plotPV{blue,semi thick}{3}{-5}{-7}
+            \plotPV{blue,thick}{4}{-3}{-6}
+            \plotPV{blue,very thick}{5}{-1}{-5}
+            \plotPV{green,ultra thick}{-11}{-10}{-0}
+            \plotPV{green,very thick}{-9}{-9}{-1}
+            \plotPV{green,thick}{-7}{-8}{-2}
+            \plotPV{green,semi thick}{-5}{-7}{-3}
+            \plotPV{green,thick}{-3}{-6}{-4}
+            \plotPV{green,very thick}{-1}{-5}{-5}
+            \plotPV{green,ultra thick}{11}{10}{0}
+            \plotPV{green,very thick}{9}{9}{1}
+            \plotPV{green,thick}{7}{8}{2}
+            \plotPV{green,semi thick}{5}{7}{3}
+            \plotPV{green,thick}{3}{6}{4}
+            \plotPV{green,very thick}{1}{5}{5}
+            \plotPV{red,ultra thick}{10}{0}{-11}
+            \plotPV{red,very thick}{9}{1}{-9}
+            \plotPV{red,thick}{8}{2}{-7}
+            \plotPV{red,semi thick}{7}{3}{-5}
+            \plotPV{red,thick}{6}{4}{-3}
+            \plotPV{red,very thick}{5}{5}{-1}
+            \plotPV{red,ultra thick}{-10}{-0}{11}
+            \plotPV{red,very thick}{-9}{-1}{9}
+            \plotPV{red,thick}{-8}{-2}{7}
+            \plotPV{red,semi thick}{-7}{-3}{5}
+            \plotPV{red,thick}{-6}{-4}{3}
+            \plotPV{red,very thick}{-5}{-5}{1}
+        }
+    \]
+	% \vspace{1cm}
+    {\LARGE \textbf{PLA Macros}} \\[0.25cm]
+    {\large \textbf{Pottarr's Linear Algebra Macros}} \\[1cm]
+    {\large \textbf{Manual and Examples}} \\[1cm]
+	% \vspace{0.5cm}
+	{\large \textbf{Pottarr}} \\[1cm]
+\end{titlepage}
+
+\tableofcontents
+
+\newpage
+
+$\PLAMatrix{b}{
+1 & 2 & 3 \\
+4 & 5 & 6
+}$
+\[
+\plotA{25cm}{25cm}{20}{5}{
+    % \addplot3[->, thick, purple] coordinates {(0, 0, 0) (1, 2, 3)};
+    % \plotxyxV{red}{(-2, 1, 10)}
+    % \plotV{red}{2}{-11}{4}
+    \plotDPV{blue}{-7}{10}{5}{V_{1}}
+    \plotDPV{green}{11}{-8}{3}{V_{2}}
+    \plotDPV{cyan}{-1}{-5}{-9}{V_{3}}
+    \plotDPV{red}{1}{5}{7}{V_{0}}
+}
+
+\end{document}
